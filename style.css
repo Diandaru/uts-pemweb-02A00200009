@@ -1,4 +1,6 @@
-* {
+*,
+*::before,
+*::after {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
@@ -31,7 +33,8 @@ nav a {
     font-weight: 600;
 }
 
-nav a:hover, nav a.active {
+nav a:hover,
+nav a.active {
     color: #38bdf8;
 }
 
@@ -66,7 +69,7 @@ nav a:hover, nav a.active {
     background: white;
     border-radius: 8px;
     overflow: hidden;
-    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
     display: flex;
     flex-direction: column;
 }
@@ -74,7 +77,9 @@ nav a:hover, nav a.active {
 .card img {
     width: 100%;
     height: 180px;
-    object-fit: cover;
+    object-fit: contain;
+    background: #f8fafc;
+    padding: 0.4rem;
 }
 
 .card-body {
@@ -102,7 +107,7 @@ nav a:hover, nav a.active {
     background: white;
     padding: 2rem;
     border-radius: 8px;
-    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
 }
 
 .form-group {
@@ -115,7 +120,8 @@ nav a:hover, nav a.active {
     font-weight: 600;
 }
 
-.form-group input, .form-group select {
+.form-group input,
+.form-group select {
     width: 100%;
     padding: 0.6rem;
     border: 1px solid #cbd5e1;
@@ -185,7 +191,9 @@ nav a:hover, nav a.active {
 .product-radio-card img {
     width: 100%;
     height: 120px;
-    object-fit: cover;
+    object-fit: contain;
+    background: #f8fafc;
+    padding: 0.35rem;
     border-radius: 6px;
     margin-bottom: 0.5rem;
 }
@@ -204,6 +212,7 @@ nav a:hover, nav a.active {
 .product-radio-card input[type="radio"]:checked + .card-content {
     font-weight: bold;
 }
+
 /* Badge Stok */
 .badge-stok {
     display: inline-block;
